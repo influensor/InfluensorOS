@@ -5,7 +5,6 @@ from engine.post_monitor.monitor import PostMonitor
 usernames = [
     "_thecosmicvoid",
     "aesthetic.viren",
-    "ashokaawardofficial",
     "choreographer_akash",
     "djdynameets",
     "eternalbright.in",
