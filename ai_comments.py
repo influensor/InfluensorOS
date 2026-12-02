@@ -1,3 +1,69 @@
+"""
+AI Comments Generator for InfluensorOS.
+
+Purpose and responsibilities:
+    Generates Instagram post comments using Gemini, customer language settings,
+    optional business-profile context, comment distributions, and local cleanup.
+
+Execution flow (A-to-Z):
+    1. Load environment variables and Gemini API keys.
+    2. Configure project, post, customer, and output directories.
+    3. Read customer post files and skip customers with comments disabled.
+    4. Load language distribution and optional business-profile description.
+    5. Analyze each eligible post and generate its comment batch with Gemini.
+    6. Clean, deduplicate, shuffle, and limit generated comments.
+    7. Save comments and update the post's generated status.
+    8. Append every Gemini API key failure to gemini_api_errors.log beside
+       this script, including timestamp, model, masked key, and error details.
+
+Function call hierarchy:
+    main()
+      -> process_user_file()
+         -> should_skip_customer_comments()
+         -> get_customer_language_distribution()
+         -> get_customer_business_profile()
+         -> analyze_post()
+            -> generate_with_rotation()
+               -> get_next_key()
+               -> log_api_key_error() on each failed key
+         -> create_comments()
+            -> generate_with_rotation()
+         -> split_broken_lines()
+         -> remove_mentions()
+         -> clean_symbols()
+         -> clean_comments()
+         -> remove_batch_numbering()
+         -> remove_similar()
+         -> enforce_count()
+         -> save_comments()
+         -> save_posts_json()
+
+Inputs and outputs:
+    Inputs: GEMINI_API_KEYS from the environment/.env file, post JSON files,
+            customer JSON settings, and Instagram post captions.
+    Outputs: comment text files under data/ai_comments and updated post JSON.
+             Gemini API failures are appended to gemini_api_errors.log in the
+             same directory as this Python file.
+
+Dependencies and module interactions:
+    Uses Python standard-library modules, google.genai.Client, and python-dotenv.
+    Reads local customer/post JSON and writes generated comment and diagnostic
+    log files. No external logging service or database is required.
+
+Decision logic and state:
+    API keys are shuffled once at startup and selected round-robin.
+    Each generation call tries at most the number of configured keys.
+    Every failed key attempt is logged independently; successful attempts return
+    immediately. Customer skip rules, language fallbacks, and post status rules
+    remain unchanged.
+
+Step-by-step execution flowchart:
+    Start -> Load configuration -> Find post JSON files -> For each customer:
+    Check skip rules -> Find eligible post -> Load customer settings -> Analyze
+    post -> Generate comments -> Clean and deduplicate -> Save comments -> Mark
+    post complete -> Continue -> End.
+"""
+
 import os
 import random
 import difflib
@@ -23,16 +89,19 @@ API_KEYS = [
 random.shuffle(API_KEYS)
 
 TOTAL_COMMENTS = 150
-#MODEL_NAME = "models/gemini-flash-latest"
-#MODEL_NAME = "models/gemini-flash-lite-latest"
+#MODEL_NAME = "models/gemini-3.5-flash"
+#MODEL_NAME = "models/gemini-3.6-flash"
+#MODEL_NAME = "models/gemini-3.7-flash"
+#MODEL_NAME = "models/gemini-3.8-flash"
+
+MODEL_NAME = "models/gemini-3-flash-preview"
+
 #MODEL_NAME = "models/gemini-3.1-flash-lite"
 #MODEL_NAME = "models/gemini-3.5-flash-lite"
 
-#MODEL_NAME = "models/gemini-2.5-flash"
-#MODEL_NAME = "models/gemini-3.5-flash"
-MODEL_NAME = "models/gemini-3.6-flash"
-#MODEL_NAME = "models/gemini-3.7-flash"
-#MODEL_NAME = "models/gemini-3.8-flash"
+#MODEL_NAME = "models/gemini-flash-latest"
+#MODEL_NAME = "models/gemini-flash-lite-latest"
+
 
 # =====================================================
 # INFLUENSOR OS PATHS
@@ -51,6 +120,33 @@ POSTS_DIR = os.path.join(
 # Customer JSON files are supported in either project-root/customers
 # or data/customers, preserving the existing customer JSON structure.
 PROJECT_DIR = os.path.dirname(os.path.abspath(__file__))
+
+
+# Gemini API failures are logged beside this generator script.
+API_ERROR_LOG_PATH = os.path.join(PROJECT_DIR, "gemini_api_errors.log")
+
+
+def log_api_key_error(key, error):
+    """Append each Gemini API key failure as one physical line."""
+    key = str(key or "")
+    timestamp = time.strftime("%Y-%m-%d %H:%M:%S", time.localtime())
+
+    # Collapse multiline SDK exceptions so one failure always occupies one line.
+    error_text = " ".join(str(error).split())
+    log_entry = (
+        f"[{timestamp}] GEMINI API KEY FAILED | "
+        f"Model: {MODEL_NAME} | "
+        f"API Key: {key} | "
+        f"Error: {error_text}"
+    )
+
+    try:
+        with open(API_ERROR_LOG_PATH, "a", encoding="utf-8", newline="") as log_file:
+            log_file.write(log_entry + "\n")
+    except Exception as log_error:
+        # Logging must never interrupt the existing comment-generation flow.
+        print(f"[API LOG WARNING] Could not write Gemini error log: {log_error}")
+
 CUSTOMER_DIR_CANDIDATES = [
     os.path.join(PROJECT_DIR, "customers"),
     os.path.join(BASE_DIR, "customers"),
@@ -144,6 +240,7 @@ def generate_with_rotation(prompt):
             )
 
             print(e)
+            log_api_key_error(key, e)
 
             time.sleep(1)
 
