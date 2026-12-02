@@ -6,8 +6,8 @@
 
   "plan": {
     "type": "single_post_per_day",
-    "start_date": "2026-11-20",
-    "expiry_date": "2026-12-20",
+    "start_date": "2026-11-22",
+    "expiry_date": "2026-12-22",
     "posts_per_day": 1
   },
 
