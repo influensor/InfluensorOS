@@ -1,31 +1,31 @@
 {
-  "customer_id": "women_communityy_",
-  "username": "women_communityy_",
-  "business_profile_description": "A prominent Indian music producer, official DJ for T-Series and Meet Bros, and multi-genre DJ artist known for high-energy sets, Bollywood remixes, and festival anthems (such as One in a Crore Remix and Yeh Mera Husn Remix). Alongside her music career, she is a passionate women's rights activist and community leader driving social impact through @diya_roars and @ngo_nayi_diya.",
+  "customer_id": "truptitrends",
+  "username": "truptitrends",
+  "business_profile_description": "A Pune-based fashion, beauty, and lifestyle finds creator (Trupti) curating affordable outfits, budget shopping hauls, styling ideas, and honest product reviews. Highlighting budget-friendly picks—including Meesho finds, floral co-ord sets, sharara and Anarkali suits, daily wear kurtis, western outfits, festive and Navratri looks, saree styles, and under-₹300 / under-₹1000 fashion—alongside community link shares and brand collaborations.",
 
   "type": "paid",
 
   "plan": {
-    "type": "multi_post_per_day",
-    "start_date": "2026-10-14",
-    "expiry_date": "2026-11-14",
-    "posts_per_day": 10
+    "type": "single_post_per_day",
+	"start_date": "2026-12-06",
+	"expiry_date": "2027-01-06",
+	"posts_per_day": 1
   },
 
   "settings": {
     "like": true,
     "comment": true,
-    "gif_comment": true,
-    "repost": true,
+	"gif_comment": true,
+	"repost": true,
     "save": true,
     "share": true,
-    "interested": true,
+	"interested": true,
     "add_to_story": false,
     "randomize_action_sequence": true,
     "comment_language_distribution": {
-      "English": 50,
-	  "Hinglish (Hindi in English/Roman script)": 50,
-      "Hindi (Devanagari script)": 0,
+      "English": 40,
+	  "Hinglish (Hindi in English/Roman script)": 40,
+      "Hindi (Devanagari script)": 5,
       "Hindi (English/Roman script)": 0,
       "Bengali (Bengali script)": 0,
       "Bengali (English/Roman script)": 0,
@@ -35,8 +35,8 @@
       "Kannada (English/Roman script)": 0,
       "Malayalam (Malayalam script)": 0,
       "Malayalam (English/Roman script)": 0,
-      "Marathi (Devanagari script)": 0,
-      "Marathi (English/Roman script)": 0,
+      "Marathi (Devanagari script)": 5,
+      "Marathi (English/Roman script)": 10,
       "Odia (Odia script)": 0,
       "Odia (English/Roman script)": 0,
       "Punjabi (Gurmukhi script)": 0,
@@ -52,6 +52,6 @@
 
   "notifications": {
     "enabled": true,
-    "mobile_numbers": ["919653454789", "918828263800"]
+    "mobile_numbers": ["919762536297"]
   }
 }
