@@ -4,6 +4,7 @@ import subprocess
 from engine.post_monitor.monitor import PostMonitor
 usernames = [
     "_thecosmicvoid",
+    "ashishydv.in",
     "aesthetic.viren",
     "choreographer_akash",
     "djdynameets",
@@ -12,6 +13,7 @@ usernames = [
     "ifbbprojyotigupta",
     "laa_belle_salon",
     "ls_beautysalon_and_makeover",
+    "pavankhillarepatil0055",
     "ria_fashionblogger",
     "shivanisharma_officia",
     "souravsharmaofficial",
