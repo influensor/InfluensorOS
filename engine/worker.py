@@ -429,7 +429,7 @@ def device_worker(device_id):
         open_post_by_url(device_id,post,customer["username"])
         
         # Initial Reel Playback Buffer
-        REEL_INITIAL_PLAYBACK_DELAY = random.randint(1, 90)
+        REEL_INITIAL_PLAYBACK_DELAY = random.randint(1, 30)
         info(f"Waiting {REEL_INITIAL_PLAYBACK_DELAY}s for initial Reel playback",device_id)
         time.sleep(REEL_INITIAL_PLAYBACK_DELAY)
 
