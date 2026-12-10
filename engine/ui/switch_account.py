@@ -5,7 +5,7 @@ from engine.logic.device_status import register_account
 
 INSTAGRAM_PKG = "com.instagram.android"
 INSTAGRAM_PROFILE_URL = "http://instagram.com/_u"
-PROFILE_ICON_XPATH = '//*[@content-desc="Profile"]'
+PROFILE_ICON_XPATH = '//*[@resource-id="com.instagram.android:id/profile_tab"]'
 
 
 # =========================
