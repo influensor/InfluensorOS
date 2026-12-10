@@ -1,11 +1,11 @@
 {
-  "customer_id": "pavankhillarepatil0055",
-  "username": "pavankhillarepatil0055",
+  "customer_id": "pavanpatil0055",
+  "username": "pavanpatil0055",
 
   "type": "paid",
 
   "plan": {
-    "type": "multi_post_per_day",
+    "type": "single_post_per_day",
 	"start_date": "2026-12-08",
 	"expiry_date": "2027-01-08",
 	"posts_per_day": 1
