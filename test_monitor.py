@@ -14,6 +14,7 @@ usernames = [
     "ifbbprojyotigupta",
     "laa_belle_salon",
     "ls_beautysalon_and_makeover",
+    "nightwalkerstheband",
     "pavankhillarepatil0055",
     "ria_fashionblogger",
     "shivanisharma_officia",
