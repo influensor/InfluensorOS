@@ -13,6 +13,7 @@ usernames = [
     "eternalbright.in",
     "faizaansofficial",
     "ifbbprojyotigupta",
+    "itsriionly",
     "laa_belle_salon",
     "lipika_maheshwari",
     "ls_beautysalon_and_makeover",

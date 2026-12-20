@@ -1,14 +1,14 @@
 {
-  "customer_id": "sellanycarz_lucknow",
-  "username": "sellanycarz_lucknow",
-  "business_profile_description": "A pre-owned and luxury car dealership in Lucknow (SELL ANY CARZ, handle @sellanycarz_lucknow, led by Manas) offering buy, sell, exchange, and finance options on certified vehicles—spanning luxury models, SUVs, and everyday cars such as the Tata Safari Dark Edition, Maruti Suzuki Grand Vitara Strong Hybrid, Mahindra Thar, and Kia Sonet alongside brand highlights across Hyundai, Honda, Ford, Mahindra, Audi, BMW, Tata, Skoda, MG, Range Rover, and Jeep. Based at DLF MyPad, Opposite Hyatt Hotel, Vibhuti Khand, Gomti Nagar, Lucknow (+91 80525 49054, sellanycarz.in), featuring customer deliveries, negotiation reels, and a celebrity association with singer Vishal Pandey.",
+  "customer_id": "aann.ii28",
+  "username": "aann.ii28",
+  "business_profile_description": "Delhi-based digital creator (Annii, handle @aann.ii28) with a background in psychology, open to brand partnerships (DM COLLAB) and sister to dog @lucy_thelabra_doll. Her page spans Delhi days, real-life resets, fitness, coffee cafés, salon style, nature, food (Bon Appétit), boho jewelry collaborations (including @thebohobling), and candid, slightly moody lifestyle reels and transformation clips. Comment guidance: Match her playful, confident energy on transformation, fashion, and jewelry collab reels; keep replies warm and relatable on dog, café, and everyday Delhi reset posts; and offer calm, knowing empathy on psychology or late-night, insomniac-mood reflections without sounding generic or overly promotional.",
 
   "type": "paid",
 
   "plan": {
     "type": "single_post_per_day",
-	"start_date": "2026-12-14",
-	"expiry_date": "2027-01-14",
+	"start_date": "2026-12-08",
+	"expiry_date": "2027-01-08",
 	"posts_per_day": 1
   },
 
@@ -52,6 +52,6 @@
 
   "notifications": {
     "enabled": true,
-    "mobile_numbers": ["917006565518"]
+    "mobile_numbers": ["919779980563"]
   }
 }
