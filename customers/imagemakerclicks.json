@@ -1,14 +1,14 @@
 {
-  "customer_id": "aann.ii28",
-  "username": "aann.ii28",
-  "business_profile_description": "Delhi-based digital creator (Annii, handle @aann.ii28) with a background in psychology, open to brand partnerships (DM COLLAB) and sister to dog @lucy_thelabra_doll. Her page spans Delhi days, real-life resets, fitness, coffee cafés, salon style, nature, food (Bon Appétit), boho jewelry collaborations (including @thebohobling), and candid, slightly moody lifestyle reels and transformation clips. Comment guidance: Match her playful, confident energy on transformation, fashion, and jewelry collab reels; keep replies warm and relatable on dog, café, and everyday Delhi reset posts; and offer calm, knowing empathy on psychology or late-night, insomniac-mood reflections without sounding generic or overly promotional.",
+  "customer_id": "imagemakerclicks",
+  "username": "imagemakerclicks",
+  "business_profile_description": "A professional wedding photography, videography, and cinematic studio based in Gorakhpur, Uttar Pradesh. Specializing in high-end wedding documentation, pre-wedding shoots, candid bridal portraits, fine art engagement stories, and professional event coverage. Offering creative visual storytelling to capture timeless moments, authentic emotions, and beautiful forever memories, with a branch at @pleasing_portrait.",
 
   "type": "paid",
 
   "plan": {
     "type": "single_post_per_day",
-	"start_date": "2026-12-08",
-	"expiry_date": "2027-01-08",
+	"start_date": "2026-12-21",
+	"expiry_date": "2027-03-21",
 	"posts_per_day": 1
   },
 
@@ -52,6 +52,6 @@
 
   "notifications": {
     "enabled": true,
-    "mobile_numbers": ["919779980563"]
+    "mobile_numbers": ["917844956488"]
   }
 }
