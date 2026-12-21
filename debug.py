@@ -26,9 +26,9 @@ from engine.ui.switch_account import switch_account
 # =========================
 
 #ACTIONS = ["open_instagram", "profile", "follow", "story", "message", "post", "view", "like", "comment", "gif_comment", "repost", "share", "share_custom", "save", "interested", "switch"]
-ACTIONS = ["post", "like"]
+ACTIONS = ["switch", "profile", "follow"]
 
-TEST_USERNAME = "shivanisharma_officia"
+TEST_USERNAME = "leena_nikumbh"
 TEST_POST_URL = {"url": "https://www.instagram.com/reel/DgM35t9iMw6/","shortcode": "DgM35t9iMw6"}
 
 # =========================
