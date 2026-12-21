@@ -19,7 +19,7 @@ usernames = [
     "ls_beautysalon_and_makeover",
     "muralisa_i",
     "nightwalkerstheband",
-    "pavankhillarepatil0055",
+    "pavanpatil0055",
     "ria_fashionblogger",
     "themona_diary",
     "thesomufied",
