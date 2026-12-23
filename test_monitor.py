@@ -26,6 +26,7 @@ usernames = [
     "themona_diary",
     "thesomufied",
     "theumangblog",
+    "trishachatterjee09",
     "truptitrends",
     "vanitas_payal_beauty999",
     "vickygetfit",
