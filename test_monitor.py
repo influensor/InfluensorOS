@@ -19,6 +19,7 @@ usernames = [
     "lipika_maheshwari",
     "ls_beautysalon_and_makeover",
     "muralisa_i",
+    "nasuschauhan",
     "nightwalkerstheband",
     "pavanpatil0055",
     "ria_fashionblogger",

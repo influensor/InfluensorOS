@@ -1,0 +1,57 @@
+{
+  "customer_id": "nasuschauhan",
+  "username": "nasuschauhan",
+  "business_profile_description": "Multi-disciplinary digital creator, co-owner, and interior consultant (SusieQ, handle @nasuschauhan) with academic and behavioral credentials (Ast. Prof., QBA, BCBA) and ties to Idea Arch. and Kaizen, sharing art, gardens, drives, budget-friendly and ethnic styling, natural hair-care routines, and skincare collaborations (including Dot & Key, Blue Nectar, and Quench Botanics) alongside travel highlights like Ooty, Mysuru, and Bengaluru. Comment guidance: Match her observant, multi-interest tone with warm, specific reactions on styling, home/garden, and road-trip posts; keep replies grounded and non-salesy on skincare/haircare collaborations; lean into reflective or appreciative notes on art, faith, and personal milestones.",
+
+  "type": "paid",
+
+  "plan": {
+    "type": "single_post_per_day",
+	"start_date": "2026-12-31",
+	"expiry_date": "2027-02-03",
+	"posts_per_day": 1
+  },
+
+  "settings": {
+    "like": true,
+    "comment": true,
+	"gif_comment": true,
+	"repost": true,
+    "save": true,
+    "share": true,
+	"interested": true,
+    "add_to_story": false,
+    "randomize_action_sequence": true,
+    "comment_language_distribution": {
+      "English": 50,
+	  "Hinglish (Hindi in English/Roman script)": 50,
+      "Hindi (Devanagari script)": 0,
+      "Hindi (English/Roman script)": 0,
+      "Bengali (Bengali script)": 0,
+      "Bengali (English/Roman script)": 0,
+      "Gujarati (Gujarati script)": 0,
+      "Gujarati (English/Roman script)": 0,
+      "Kannada (Kannada script)": 0,
+      "Kannada (English/Roman script)": 0,
+      "Malayalam (Malayalam script)": 0,
+      "Malayalam (English/Roman script)": 0,
+      "Marathi (Devanagari script)": 0,
+      "Marathi (English/Roman script)": 0,
+      "Odia (Odia script)": 0,
+      "Odia (English/Roman script)": 0,
+      "Punjabi (Gurmukhi script)": 0,
+      "Punjabi (English/Roman script)": 0,
+      "Tamil (Tamil script)": 0,
+      "Tamil (English/Roman script)": 0,
+      "Telugu (Telugu script)": 0,
+      "Telugu (English/Roman script)": 0,
+      "Urdu (Perso-Arabic script)": 0,
+      "Urdu (English/Roman script)": 0
+    }
+  },
+
+  "notifications": {
+    "enabled": true,
+    "mobile_numbers": ["919593770035"]
+  }
+}

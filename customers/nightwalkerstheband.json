@@ -8,7 +8,7 @@
   "plan": {
     "type": "multi_post_per_day",
     "start_date": "2026-12-11",
-    "expiry_date": "2027-01-11",
+    "expiry_date": "2027-01-14",
     "posts_per_day": 10
   },
 
