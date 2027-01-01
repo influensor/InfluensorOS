@@ -3,11 +3,10 @@ import random
 import subprocess
 from engine.post_monitor.monitor import PostMonitor
 usernames = [
-    "_thecosmicvoid",
     "aanmolsharma__",
+    "aesthetic.viren",
     "ashishydv.in",
     "bite.me.up",
-    "aesthetic.viren",
     "choreographer_akash",
     "djdynameets",
     "eternalbright.in",
@@ -31,7 +30,6 @@ usernames = [
     "truptitrends",
     "vanitas_payal_beauty999",
     "vickygetfit",
-    "wander_bites_duo",
     "wearstrangers",
     "worldspassport"
  ]
