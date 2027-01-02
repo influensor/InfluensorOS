@@ -6,10 +6,10 @@
   "type": "paid",
 
   "plan": {
-    "type": "single_post_per_day",
-	"start_date": "2026-12-14",
-	"expiry_date": "2027-01-17",
-	"posts_per_day": 1
+    "type": "multi_post_per_day",
+	"start_date": "2027-01-02",
+	"expiry_date": "2027-02-03",
+	"posts_per_day": 10
   },
 
   "settings": {
@@ -23,8 +23,8 @@
     "add_to_story": false,
     "randomize_action_sequence": true,
     "comment_language_distribution": {
-      "English": 50,
-	  "Hinglish (Hindi in English/Roman script)": 50,
+      "English": 75,
+	  "Hinglish (Hindi in English/Roman script)": 25,
       "Hindi (Devanagari script)": 0,
       "Hindi (English/Roman script)": 0,
       "Bengali (Bengali script)": 0,
@@ -52,6 +52,6 @@
 
   "notifications": {
     "enabled": true,
-    "mobile_numbers": ["917006565518"]
+    "mobile_numbers": ["919015113357"]
   }
 }
